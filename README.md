@@ -7,6 +7,6 @@
 
 <p align="center">
   <a href="https://www.readmecodegen.com/custom-github-card-generator">
-    <img src="https://www.readmecodegen.com/api/github-stats/svg?username=aakritiieee7&showBorder=false&prs=false&followers=false&following=false" alt="GitHub Stats">
+    <img src="https://www.readmecodegen.com/api/github-stats/svg?username=aakritiieee7&issues=false&followers=false&following=false" alt="GitHub Stats">
   </a>
 </p>
