@@ -6,5 +6,7 @@
 - Ask me about **Open Source, My Hackathon Learnings and Innovation Under Deadlines.**
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aakritiieee7&theme=graywhite" /> 
+  <a href="https://www.readmecodegen.com/custom-github-card-generator">
+    <img src="https://www.readmecodegen.com/api/github-stats/svg?username=aakritiieee7&showBorder=false&prs=false&followers=false&following=false" alt="GitHub Stats">
+  </a>
 </p>
